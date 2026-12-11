@@ -1,19 +1,19 @@
 [
     {
         "Author": "Naoki Egusa",
-        "Name": "Laplace",
-        "InternalName": "Laplace",
-        "AssemblyVersion": "0.0.5.33",
+        "Name": "AutoOBSRecorder",
+        "InternalName": "AutoOBSRecorder",
+        "AssemblyVersion": "0.0.1.1",
         "Description": "",
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
-        "DownloadLinkInstall": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/Laplace/latest.zip",
+        "DownloadLinkInstall": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AutoOBSRecorder/latest.zip",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadLinkTesting": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/Laplace/latest.zip",
-        "DownloadLinkUpdate": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/Laplace/latest.zip",
+        "DownloadLinkTesting": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AutoOBSRecorder/latest.zip",
+        "DownloadLinkUpdate": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AutoOBSRecorder/latest.zip",
         "DownloadCount": 0,
-        "LastUpdated": "1781916025"
+        "LastUpdated": "1796985305"
     },
     {
         "Author": "Naoki Egusa",
@@ -29,22 +29,22 @@
         "DownloadLinkTesting": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AkashicRecords/latest.zip",
         "DownloadLinkUpdate": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AkashicRecords/latest.zip",
         "DownloadCount": 0,
-        "LastUpdated": "1781916025"
+        "LastUpdated": "1796985305"
     },
     {
         "Author": "Naoki Egusa",
-        "Name": "AutoOBSRecorder",
-        "InternalName": "AutoOBSRecorder",
-        "AssemblyVersion": "0.0.1.1",
+        "Name": "Laplace",
+        "InternalName": "Laplace",
+        "AssemblyVersion": "0.0.6.2",
         "Description": "",
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
-        "DownloadLinkInstall": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AutoOBSRecorder/latest.zip",
+        "DownloadLinkInstall": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/Laplace/latest.zip",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadLinkTesting": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AutoOBSRecorder/latest.zip",
-        "DownloadLinkUpdate": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/AutoOBSRecorder/latest.zip",
+        "DownloadLinkTesting": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/Laplace/latest.zip",
+        "DownloadLinkUpdate": "https://github.com/NaokiEgusa/NaokiEgusaPlugins/raw/main/plugins/Laplace/latest.zip",
         "DownloadCount": 0,
-        "LastUpdated": "1781916025"
+        "LastUpdated": "1796985305"
     }
 ]
